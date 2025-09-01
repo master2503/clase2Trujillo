@@ -1,0 +1,80 @@
+/* app.component.css */
+
+/* Fondo general */
+body, :host {
+    background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #22223b;
+}
+
+/* Contenedor principal */
+.main-container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(60, 72, 88, 0.12);
+    padding: 32px;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    color: #3a3a5a;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+/* Botones */
+button {
+    background: #6366f1;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+/* Inputs */
+input, select, textarea {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin-bottom: 14px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Enlaces */
+a {
+    color: #6366f1;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #4338ca;
+}
+
+/* Listas */
+ul, ol {
+    padding-left: 24px;
+    margin-bottom: 18px;
+}
+
+/* Tarjetas */
+.card {
+    background: #f1f5f9;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(60, 72, 88, 0.08);
+    padding: 20px;
+    margin-bottom: 18px;
+}

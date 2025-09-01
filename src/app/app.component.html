@@ -1,0 +1,17 @@
+<header>
+    <h1>Bienvenido a Nuestra Página</h1>
+</header>
+<main>
+    <p>Esta es una página de bienvenida interactiva.</p>
+    <button (click)="showWelcome()">Haz clic aquí para una sorpresa</button>
+    <button (click)="addItem()">Agregar elemento</button>
+    <button (click)="removeItem()">Eliminar último elemento</button>
+    <ul>
+        <li *ngFor="let item of items">{{ item }}</li>
+    </ul>
+</main>
+<footer>
+    <p>&copy; 2025 desarrollo de apps</p>
+</footer>
+
+<router-outlet />
