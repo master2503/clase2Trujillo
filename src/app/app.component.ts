@@ -14,7 +14,7 @@ export class AppComponent {
   items: string[] = [];
 
   showWelcome() {
-    alert('¡Bienvenido! Esta es tu petuche 🎉');
+    alert('¡Bienvenido! Esta es tu sorpresa 🎉');
   }
 
   addItem() {
